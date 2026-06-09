@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".TableBasicActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tabla Básica"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <TableLayout
+        android:id="@+id/table_datos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary">
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="48dp"
+                android:text="ID"
+                android:textColor="@color/white"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:text="Nombre"
+                android:textColor="@color/white"
+                android:gravity="center"
+                android:layout_weight="1" />
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="48dp"
+                android:text="Precio"
+                android:textColor="@color/white"
+                android:gravity="center" />
+
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="001" android:gravity="center" />
+            <TextView android:text="Producto A" android:gravity="center" />
+            <TextView android:text="$25.00" android:gravity="center" android:textColor="@color/primary" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="002" android:gravity="center" />
+            <TextView android:text="Producto B" android:gravity="center" />
+            <TextView android:text="$35.00" android:gravity="center" android:textColor="@color/primary" />
+        </TableRow>
+
+        <TableRow>
+            <TextView android:text="003" android:gravity="center" />
+            <TextView android:text="Producto C" android:gravity="center" />
+            <TextView android:text="$45.00" android:gravity="center" android:textColor="@color/primary" />
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>

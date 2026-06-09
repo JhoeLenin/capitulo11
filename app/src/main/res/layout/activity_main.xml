@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="LinearLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnLinearBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Básico (Vertical/Horizontal)" />
+
+        <Button
+            android:id="@+id/btnLinearLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login (Vertical)" />
+
+        <Button
+            android:id="@+id/btnLinearCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Card Horizontal" />
+
+        <Button
+            android:id="@+id/btnLinearNested"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estructura Anidada" />
+
+        <Button
+            android:id="@+id/btnLinearWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Responsive con weight" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FrameLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnFrameBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Básico (Superposición)" />
+
+        <Button
+            android:id="@+id/btnFrameBadge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Badge sobre Imagen" />
+
+        <Button
+            android:id="@+id/btnFrameFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contenedor de Fragment" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="RelativeLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnRelativeBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Posicionamiento Relativo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ConstraintLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnConstraintBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Básico (Constraints)" />
+
+        <Button
+            android:id="@+id/btnConstraintGuideline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guidelines" />
+
+        <Button
+            android:id="@+id/btnConstraintBarrier"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Barriers" />
+
+        <Button
+            android:id="@+id/btnConstraintChain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chains" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TableLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnTableBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tabla Básica" />
+
+        <Button
+            android:id="@+id/btnTableDinamic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tabla Dinámica" />
+
+        <Button
+            android:id="@+id/btnFragmentReport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fragment Report" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GridLayout"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnGridBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Galería Básica" />
+
+        <Button
+            android:id="@+id/btnGridCalculator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculadora" />
+
+        <Button
+            android:id="@+id/btnGridGaleria"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Grid Dinámico" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Space"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnSpaceBasic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Espaciador Invisible" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Capitulo11">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".LinearBasicActivity" />
+        <activity android:name=".LinearLoginActivity" />
+        <activity android:name=".LinearCardActivity" />
+        <activity android:name=".LinearNestedActivity" />
+        <activity android:name=".LinearWeightActivity" />
+        <activity android:name=".FrameBasicActivity" />
+        <activity android:name=".FrameBadgeActivity" />
+        <activity android:name=".FrameFragmentActivity" />
+        <activity android:name=".RelativeBasicActivity" />
+        <activity android:name=".RelativeTransformActivity" />
+        <activity android:name=".ConstraintBasicActivity" />
+        <activity android:name=".ConstraintGuidelineActivity" />
+        <activity android:name=".ConstraintBarrierActivity" />
+        <activity android:name=".ConstraintChainActivity" />
+        <activity android:name=".TableBasicActivity" />
+        <activity android:name=".TableDinamicActivity" />
+        <activity android:name=".ReporteHostActivity" />
+        <activity android:name=".GridBasicActivity" />
+        <activity android:name=".GridCalculatorActivity" />
+        <activity android:name=".GridGaleriaActivity" />
+        <activity android:name=".SpaceBasicActivity" />
+    </application>
+
+</manifest>
